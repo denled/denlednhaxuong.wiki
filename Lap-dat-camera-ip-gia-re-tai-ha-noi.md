@@ -1,14 +1,14 @@
 ## I, Giới thiệu công ty
 
 Camera Hitech là một trong những công ty luôn đi đầu trong lĩnh vực <b><a href="http://lapdatcameraquansat.biz/news/lap-dat-camera/lap-dat-camera-ip.html" title="lap dat camera ip" rel="dofollow"><strong>lap dat camera ip</strong></a></b> tại Hà Nội với giá rẻ nhất. Công ty camera Hitech được thành lập cách đây khá lâu với đội ngũ nhân viên giàu kinh nghiệm từng lắp đặt hàng nghìn công trình **camera IP** tại Hà Nội và trên cả nước. 
-Các bạn đang phân vân <b><a href="https://storify.com/dovanthie/l-p-t-camera-ip-gia-r-t-i-ha-n-i" title="lap dat camera ip gia re" rel="dofollow"><strong>lap dat camera ip gia re</strong></a></b> thì có chất lượng hay không ?. Chúng tôi xin đảm bảo với các bạn rằng quy trình <b><a href="http://lapdatcameraquansat.biz/" title="lap dat camera" rel="dofollow"><strong>lap dat camera</strong></a></b> của chúng tôi rẻ nhất nhưng chất lượng thì không kém các công ty cùng lĩnh vực hơn thế nữa sau khi lắp đặt xong chúng tôi còn bảo hành lâu nhất dành cho các khách hàng. Vậy nên bạn hãy yên tâm khi đến với chúng tôi.
+Các bạn đang phân vân <b><a href="https://storify.com/dovanthie/l-p-t-camera-ip-gia-r-t-i-ha-n-i" title="lap dat camera ip gia re" rel="dofollow"><strong>lap dat camera ip gia re</strong></a></b> thì có chất lượng hay không ?. Chúng tôi xin đảm bảo với các bạn rằng quy trình lắp đặt camera của chúng tôi rẻ nhất nhưng chất lượng thì không kém các công ty cùng lĩnh vực hơn thế nữa sau khi lắp đặt xong chúng tôi còn bảo hành lâu nhất dành cho các khách hàng. Vậy nên bạn hãy yên tâm khi đến với chúng tôi.
 
 ## II, Quy trình lắp đặt camera IP
 
 - Nhận đơn hàng và gặp khách hàng
 - Tư vấn loại camera IP nào phù hợp với không gian của khách hàng
 - Lên bảng giá rẻ nhất đối dành cho khách hàng
-- Thi công lắp đặt camera
+- Thi công <b><a href="http://lapdatcameraquansat.biz/" title="lap dat camera" rel="dofollow"><strong>lap dat camera</strong></a></b>
 - Bàn giao công trình cho khách
 
 ## III, Ưu điểm việc lắp đặt camera IP
