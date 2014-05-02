@@ -6,7 +6,7 @@
 - Bằng dây hoặc bằng các bảng có màu
 - Được gắn đèn led nhỏ 
 
-## II, Lợi ích đèn led trang trí đem lại
+## II, Lợi ích <b><a href="http://starled.vn/news/tin-tuc-chuyen-nganh/den-led-trang-tri.html" title="đèn led trang trí" rel="dofollow"><strong>đèn led trang trí</strong></a></b> đem lại
 
 - Thu hút khách hàng
 - Trang trí theo sở thích của bạn
