@@ -1,16 +1,21 @@
 <b><a href="http://starled.vn/den-led-day/" title="den led day" rel="dofollow"><strong>den led day</strong></a></b> là loại đèn led được sử dụng nhiều trong nhà hàng khách sạn nhằm mục đích đen lại sự sang trọng, khác biệt và chủ yếu đem lại sự thoải mái dành cho khách hàng mỗi khi ăn uống hay ngủ nghỉ.
 
 ## I, Lợi ích **đèn led dây**
+
 - Thu hút khách hàng từ cách nhìn bên ngoài
 - Đem lại sự sang trọng trong mỗi nhà hàng
 - Đem lại sự tò mò với khách hàng
 - Nổi bật không gian cho bạn 
+
 ## II, Đặc điểm **đèn led dây STARLED** khác với các công ty khác
+
 - Đa dạng về màu sắc
 - giá thành phải chăng
 - Bảo hành lâu năm nhất
 - Hỗ trợ lắp đặt 24/24
+
 ## III, Các loại <b><a href="http://starled.vn/" title="den led" rel="dofollow"><strong>den led</strong></a></b> dây thường được sử dụng nhất hiện nay
+
 Đèn led dây 5050 outdoor IP68:
 Thông số kỹ thuật:
 Đèn led dây 5050 outdoor IP68
