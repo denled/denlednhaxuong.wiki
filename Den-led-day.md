@@ -16,8 +16,10 @@
 
 ## III, Các loại <b><a href="http://starled.vn/" title="den led" rel="dofollow"><strong>den led</strong></a></b> dây thường được sử dụng nhất hiện nay
 
-Đèn led dây 5050 outdoor IP68:
+**Đèn led dây 5050** outdoor IP68:
+
 Thông số kỹ thuật:
+
 Đèn led dây 5050 outdoor IP68
 Model
 ST5050U-60W
