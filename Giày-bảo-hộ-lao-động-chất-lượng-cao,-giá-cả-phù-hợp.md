@@ -9,8 +9,7 @@
 - Giày bảo hộ lao động DOHAN được thiết kế một cách tinh xảo, gọn nhẹ tạo cảm giác thoải mái cho người sử dụng
 - Giày bảo hộ lao động DOHAN được làm từ những nguyên liệu tốt nhất trên thị trường hiện nay.
 
-## 3. Vì sao nên mua giày <b><a href="http://baohodohan.com/" title="bảo hộ lao động" rel="dofollow">
-<strong>bảo hộ lao động</strong></a></b> DOHAN?
+## 3. Vì sao nên mua giày <b><a href="http://baohodohan.com/" title="bảo hộ lao động" rel="dofollow"><strong>bảo hộ lao động</strong></a></b> DOHAN?
 - Tất cả các sản phẩm của công ty chúng tôi đều có nguồn gốc, xuất xứ rõ ràng vì vậy bạn có thể yên tâm mua hàng mà không sợ dính hàng giả, hàng nhái, tránh được việc “tiền mất tật mang”.
 - Đến với công ty chúng tôi bạn sẽ được tư vấn một cách kỹ càng và nhiệt tình về mỗi sản phẩm.
 - Chúng tôi là công ty uy tín hàng đầu hà nội vì vậy nếu bạn muốn mua những đôi giày chất lượng nhất thì hãy đến với công ty bảo hộ lao động DOHAN của chúng tôi.
