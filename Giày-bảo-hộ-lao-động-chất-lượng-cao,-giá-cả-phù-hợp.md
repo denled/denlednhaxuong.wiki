@@ -5,7 +5,7 @@
 - Ngăn không chân của chúng ta tiếp xúc trực tiếp với những vật thể như: đinh, mảnh chai mảnh sành…
 
 ## 2. Đặc điểm của giày bảo hộ lao động DOHAN
-- Đến với công ty của chúng tôi bạn sẽ được lựa chọn những chiếc mũ <b><a href="http://congtybaoholaodong.com/" title="bao ho lao dong" rel="dofollow"><strong>bao ho lao dong</strong></a></b> tốt nhất với những giá cả rất phù hợp.
+- Đến với công ty của chúng tôi bạn sẽ được lựa chọn những chiếc giày <b><a href="http://congtybaoholaodong.com/" title="bao ho lao dong" rel="dofollow"><strong>bao ho lao dong</strong></a></b> tốt nhất với những giá cả rất phù hợp.
 - Giày bảo hộ lao động DOHAN được thiết kế một cách tinh xảo, gọn nhẹ tạo cảm giác thoải mái cho người sử dụng
 - Giày bảo hộ lao động DOHAN được làm từ những nguyên liệu tốt nhất trên thị trường hiện nay.
 
