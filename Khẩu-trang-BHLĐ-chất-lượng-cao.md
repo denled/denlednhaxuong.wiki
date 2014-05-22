@@ -15,4 +15,4 @@
 - Ngoài ra khi mua hàng của DOHAN bạn sẽ được hưởng rất nhiều ưu đãi như mua 5 tặng 1 hay những chương trình vui như bốc thăm trúng thưởng với nhều phần quà khác nhau.
 
 ## IV. cách đặt hàng 
-Nếu bạn thực sự muốn mua những trang thiết bị bảo hộ lao động thì hãy đến với chúng tôi thông qua địa chỉ sau: Phòng 1603 Tòa nhà GP Invest 170 Đê La Thành Đống Đa HN. Ngoài ra bạn có thể đặt hàng một cách nhanh nhất thông qua website: http://congtybaoholaodong.com/ chúng tôi sẽ giao hàng tận nơi một cách nhất có thể.
+Nếu bạn thực sự muốn mua những trang thiết bị bảo hộ lao động thì hãy đến với chúng tôi thông qua địa chỉ sau: Phòng 1603 Tòa nhà GP Invest 170 Đê La Thành Đống Đa HN. Ngoài ra bạn có thể đặt hàng một cách nhanh nhất thông qua website: <b><a href="http://congtybaoholaodong.com/" title="http://congtybaoholaodong.com/" rel="dofollow"><strong>http://congtybaoholaodong.com/</strong></a></b> chúng tôi sẽ giao hàng tận nơi một cách nhất có thể.
