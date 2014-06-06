@@ -2,11 +2,11 @@ Cùng với xu hướng phát triển của xã hội hiện nay, nhu cầu chi�
 
 Sử dụng **den led** giúp tiết kiệm điện và bảo vệ môi trường
 
-Để có thể chọn [đèn led](http://haledco.vn/) có công suất, hiệu suất chiếu sáng và đảm bảo tính ổn định chúng ta cần lưu ý những thông số kỹ thuật sau:
+Để có thể chọn [**đèn led**](http://haledco.vn/) có công suất, hiệu suất chiếu sáng và đảm bảo tính ổn định chúng ta cần lưu ý những thông số kỹ thuật sau:
 CRI: Color Rendering Index - Độ hoàn màu (hay là khả năng hiển thị màu sắc)
 Chỉ số này đo mức độ trung thực của màu sắc của một bảng màu chuẩn gồm 18 màu dưới nguồn sáng đang được đánh giá và so sánh nó với màu sắc dưới nguồn sáng chuẩn. Sự khác biệt này được hiểu là, nếu CRI = 80 đồng nghĩa với việc ánh sáng của loại đèn này giống ánh sáng thật đển 80%.. Tiêu chuẩn châu âu quy định tất cả đèn có độ sáng tốt phải có CRI từ 80 trở lên. CRI là một yếu tố quan trọng đánh giá chất lượng của nguồn sáng nhân tạo bằng cách so sánh nó với nguồn sáng tự nhiên (mặt trời). Để đạt được CRI cao thì nhà sản xuất phải hi sinh nhiều thứ: Chip LED phải là loại đắt tiền và hiệu suất phát quang cũng bị giảm đi khi CRI tăng lên.
 Cường độ ánh sáng (Lumen)
-Thông số này cho chúng ta biết được độ sáng của đèn, chỉ số lumen càng cao đồng nghĩa với việc cường độ ánh sáng càng mạnh. So với bóng đèn sợi đốt với cùng công suất, cường độ ánh sáng của đèn LED siêu sáng luôn lớn hơn bởi chip led phát quang tốt hơn sợi Vonfram truyền thống. Hơn nữa, [đèn led](http://starled.vn/) là nguồn sáng có hướng, nghĩa là ánh sáng của nó chỉ tập trung vào một hướng vậy nên nó giúp cho việc chiếu sáng trở nên hiệu quả hơn nhiều so với các loại đèn khác.
+Thông số này cho chúng ta biết được độ sáng của đèn, chỉ số lumen càng cao đồng nghĩa với việc cường độ ánh sáng càng mạnh. So với bóng đèn sợi đốt với cùng công suất, cường độ ánh sáng của đèn LED siêu sáng luôn lớn hơn bởi chip led phát quang tốt hơn sợi Vonfram truyền thống. Hơn nữa, [**đèn led**](http://starled.vn/) là nguồn sáng có hướng, nghĩa là ánh sáng của nó chỉ tập trung vào một hướng vậy nên nó giúp cho việc chiếu sáng trở nên hiệu quả hơn nhiều so với các loại đèn khác.
 Ví dụ nếu sử dụng bóng đèn truyền thống, toàn bộ ánh sáng sẽ phát xạ ra khắp môi trường xung quanh, gây ra sự lãng phí, vậy nên họ mới sử dụng chụp đèn làm đổi hướng ánh sáng giúp nó tập trung hơn và phía muốn chiếu sáng, đồng thời tránh việc ánh sáng chiếu mạnh vào mắt, ảnh hưởng không tốt tới thị lực
 Chíp Led
 Trên thế giới có khoảng hơn 10 nhà sản xuất Chíp **LED** nổi tiếng và uy tín nhất là OSRAM (Đức), NICHIA (Nhật) có cả 1 số nhà sx chíp uy tín khác như Epistar (Đài Loan), BridgeLux (Mỹ)…..
