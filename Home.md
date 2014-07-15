@@ -1,1 +1,1 @@
-Welcome to the denled wiki! thank you. Please visite <a href="http://starled.vn/den-led-nha-xuong/" title="Den led"><b>Den Led</b></a> Please visite <a href="http://sachkynang.vn" title="sach ky nang"><b>sach ky nang</b></a>
+Welcome to the denled wiki! thank you. Please visite <a href="http://ketsatvietmy.com/" title="ket sat"><b>ket sat</b></a> Please visite <a href="http://sachkynang.vn" title="sach ky nang"><b>sach ky nang</b></a>
