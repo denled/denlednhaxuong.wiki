@@ -1,1 +1,1 @@
-Welcome to the denled wiki! thank you. Please visite <a href="http://ketsatvietmy.com/" title="két sắt"><b>ket sat</b></a> Please visite <a href="http://sachkynang.vn" title="sach ky nang"><b>sach ky nang</b></a>
+Welcome to the denled wiki! thank you. Please visite <a href="http://camerasanboo.com/lap-dat-camera"><b>lap dat camera</b></a> Please visite <a href="http://congtybaoholaodong.com/"><b>cong ty bao ho lao dong</b></a>
