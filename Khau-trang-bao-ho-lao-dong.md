@@ -1,0 +1,11 @@
+[khẩu trang bảo hộ](http://congtybaoholaodong.com/khau-trang/)ộ là thiết bị bảo hộ lao động không thể thiếu trong cuộc sống hằng ngày của mỗi chúng ta. Không chỉ góp phần bảo vệ mũ mà còn có khả năng chống lại nhiều bệnh tật, vi khuẩn đang hoạt động trong không khí. Ngày nay có quá nhiều công ty bán thiết bị bảo hộ trên địa bàn hàn nội, nhưng chúng tôi vẫn phải cảnh báo tới quý khách hàng vì có nhiều chỉ vì chút lợi ích trước mắt mà cung cấp các loại bảo hộ kém chất lượng, hàng nhái.
+
+[cửa hàng bảo hộ lao động dohan](http://congtybaoholaodong.com/) hiện là đơn vị chuyên cung cấp các loại khẩu trang bảo hộ chất lượng hoàn hảo, đảm bảo chính hãng, bảo vệ mũi tránh khỏi những vi khuẩn, không khí, khí độc khi tham gia làm việc trên công trường, gia đình hoặc khi tham gia giao thông trên đường. Bên cạnh các loại khẩu trang đơn vị DOHAN chúng tôi còn cung cấp các loại [găng tay cao su](http://congtybaoholaodong.com/gang-tay-cao-su/), [gang tay chong cat](http://congtybaoholaodong.com/gang-tay-chong-cat/), mũ bảo hộ lao động, kính bảo hộ lao động…giá cực rẻ. Nhanh tay liên hệ ngay để được tư vấn chính xác các loại sản phẩm phù hợp với công việc.
+
+Do nhu cầu sử dụng rông rãi của hàng trăm triệu người trên cả nước do đó đơn vị chúng tôi đã và đang thành lập nhiều cơ sở cung cấp các loại khẩu trang bảo hộ trên các quận huyện và các tỉnh thành từ bắc vào nam. Dù bạn đang ở nơi đâu, ở tỉnh thành nào chỉ cần nhấc máy lên liên hệ với DOHAN chúng tôi, chúng tôi sẽ cung cấp hàng một cách nhanh nhất. Bạn không cần phải lo về sản phẩm bởi vì trong kho của chúng tôi luôn có sẵn sản phẩm để cung cấp cho quý khách dù lớn đến đâu chúng tôi vẫn có thể cung cấp đầy đủ. Xem mũ quần áo bảo hộ click vào đường link sau bạn nhé: [quan ao bao ho lao dong](http://congtybaoholaodong.com/quan-ao-bao-ho/)
+
+Thông tin liên hệ:Nhanh tay liên hệ với công ty bảo hộ DOHAN để được mua những chiếc khẩu trang bảo hộ lao động chất lượng, giá rẻ nhất tại Hà Nội nhé.
+VPGD: Số nhà 37, ngõ 283 Đội Cấn, Quận Ba Đình, Hà Nội
+Hotline: 0969.613.939 - 0904.809.678
+Email: baohovietnam@gmail.com
+Website: [bao ho lao dong](http://baohodohan.com/)
